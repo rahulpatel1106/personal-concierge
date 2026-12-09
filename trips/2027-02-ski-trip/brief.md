@@ -36,6 +36,22 @@
 
 ---
 
+## Driving options (from Raleigh)
+**Honest take:** Ski areas you can drive to from Raleigh are small and mostly run on man-made snow, and they can get icy. They work well for beginners, for Kali, or for a cheap 2–3 night trip. They won't feel like Utah.
+
+| Option | Drive | Why | Catch |
+|---|---|---|---|
+| **Wintergreen, VA + Charlottesville** | ~3.5 hr | Best fit for you two: ski 1–2 days, then Charlottesville for wineries, a good dinner scene and cocktail bars. Gives your wife a reason to come. | Small mountain; the resort village is quiet at night |
+| **Blowing Rock / Boone, NC** (Appalachian Ski Mtn, Sugar, Beech) | ~3–3.5 hr | Closest. Blowing Rock is a cute, walkable town with shops. Chetola Resort or Westglow Spa as the base. Great beginner hills for Kali. | Smallest terrain; weekend crowds |
+| **Snowshoe, WV** | ~6 hr | Biggest mountain in the Southeast, with a car-free village at the top | Long drive, remote, little food scene |
+| **Massanutten, VA** | ~4 hr | Family-friendly, indoor waterpark as a backup | Not much character |
+
+**My pick if driving:** Wintergreen + 1 night in Charlottesville. Ski one day, wineries and a nice dinner the next.
+
+**Drive vs. fly:** Drive if this is a family trip with Kali learning, or a cheap long weekend. Fly to Park City if the skiing itself is the point.
+
+---
+
 ## Things to decide / book early
 - [ ] **Who's going?** Couple (grandparent drop-off), family with Kali, or friends
 - [ ] **Do you both ski?** Changes whether we pick ski-in/out or a town-center hotel
@@ -49,3 +65,4 @@
 
 ## Status
 - 2026-12-09: Rahul added ski trip idea for late Jan/Feb 2027. Brief created. Leading pick: Park City / Deer Valley.
+- 2026-12-09: Added driving options. Driving pick: Wintergreen, VA + Charlottesville.
