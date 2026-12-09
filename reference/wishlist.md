@@ -10,6 +10,7 @@
 
 ## Couple / family
 - **Mackinac Island** — family trip idea for **2027**
+- **Ski trip** — late Jan / Feb 2027. Leading pick: Park City / Deer Valley. See `trips/2027-02-ski-trip/brief.md` (added 2026-12-09)
 
 ## Wife's birthday 2026 — DECIDED & BOOKED
 *(Decided June 10, 2026)*
